@@ -1,8 +1,12 @@
-#initialize one time for each project to start git
+# initialize one time for each project to start git
 git init
 
+# have to do every time to add something
 git add .
+
+# every time you commit 
 git commit -m "first commit"
+
 git branch -M main
 git remote add origin https://github.com/raselbabu273/my-first-github.git
 git push -u origin main
